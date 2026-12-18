@@ -193,3 +193,8 @@ Listings are checked by hand. Always confirm fees, coverage and terms with the p
 ## Licence
 
 [MIT](LICENSE)
+
+
+## Uganda
+
+- [RavenPay](https://github.com/raven9-glitch/ravenpay-python) — Open-source Python SDK for MTN MoMo Uganda (Collections, Disbursements, Refunds, Account APIs, Webhooks). MIT licensed. Verified against MTN sandbox under concurrency.
