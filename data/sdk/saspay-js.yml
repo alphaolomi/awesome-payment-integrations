@@ -1,0 +1,10 @@
+name: saspay-js
+provider: SasPay
+language: JavaScript/TypeScript
+official: false
+url: https://github.com/berenger27/saspay-js
+package: https://www.npmjs.com/package/saspay-js
+license: MIT
+description: Unofficial JavaScript/TypeScript SDK for SasPay - mobile-money softpay, hosted checkout, payouts and signed webhooks. Zero dependencies.
+maintained: true
+last_checked: 2026-12-20
